@@ -114,7 +114,8 @@ aic_bic <- function(dat, mod_func){
 # assess the generalization/prediction of the model
 #' @importFrom stats4 logLik AIC BIC
 #' @importFrom stats predict.glm dbinom
-#' @import tidyr dplyr pROC
+#' @import tidyr dplyr
+#' @rawNamespace import(pROC, except = c(polygon, arrows))
 cv <- function(dat, mod_func, k=4){
   # resolve no visible binding NOTE during check()
   type <- NULL
